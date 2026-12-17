@@ -1,0 +1,90 @@
+# ==========================================
+# 1. OS, Android Studio & IntelliJ IDEA
+# ==========================================
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Both Android Studio and IntelliJ IDEA generate these
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.swp
+*.swo
+*~
+
+# ==========================================
+# 2. Secrets, Environment & Local Config
+# ==========================================
+.env
+.env.*
+!.env.example
+*.local
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+*.truststore
+*.log
+
+# ==========================================
+# 3. Backend (Spring Boot / Maven / Gradle)
+# ==========================================
+backend/**/target/
+backend/**/build/
+backend/**/.gradle/
+backend/**/out/
+backend/**/*.jar
+backend/**/*.war
+backend/**/*.ear
+backend/**/logs/
+backend/**/hs_err_pid*.log
+backend/**/replay_pid*.log
+
+# Local Spring Boot & Docker overrides
+backend/**/application-local.yml
+backend/**/application-local.yaml
+backend/**/application-local.properties
+backend/**/docker-compose.override.yml
+
+# ==========================================
+# 4. Frontend (Flutter / Dart)
+# ==========================================
+frontend/**/.dart_tool/
+frontend/**/build/
+frontend/**/.packages
+frontend/**/.flutter-plugins
+frontend/**/.flutter-plugins-dependencies
+
+# Keep pubspec.lock for Flutter applications so teammates use the same versions.
+# Uncomment the line below only if you prefer to ignore it:
+# frontend/**/pubspec.lock
+
+# Android
+frontend/**/android/.gradle/
+frontend/**/android/captures/
+frontend/**/android/local.properties
+frontend/**/android/**/GeneratedPluginRegistrant.java
+frontend/**/android/**/GeneratedPluginRegistrant.kt
+
+# iOS & macOS
+frontend/**/ios/Pods/
+frontend/**/ios/.symlinks/
+frontend/**/ios/Flutter/Flutter.framework
+frontend/**/ios/Flutter/Flutter.podspec
+frontend/**/ios/Flutter/Generated.xcconfig
+frontend/**/ios/Flutter/ephemeral/
+frontend/**/macos/Flutter/Flutter-Debug.xcconfig
+frontend/**/macos/Flutter/Flutter-Release.xcconfig
+frontend/**/macos/Flutter/ephemeral/
+frontend/**/macos/Pods/
+
+# Windows & Linux desktop (if enabled)
+frontend/**/windows/flutter/ephemeral/
+frontend/**/linux/flutter/ephemeral/
